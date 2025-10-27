@@ -23,56 +23,30 @@
 </head>
 <body>
     <!-- Header -->
-    <header class="header">
-        <!-- Top bar -->
-        <div class="header-top">
-            <div class="container header-top-content">
-                <div class="header-top-items">
-                    <div class="header-top-item">
-                        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                        </svg>
-                        <span>Emergency: (555) 123-4567</span>
-                    </div>
-                    <div class="header-top-item">
-                        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="12" r="10" />
-                            <polyline points="12 6 12 12 16 14" />
-                        </svg>
-                        <span>24/7 Emergency Care</span>
-                    </div>
-                    <div class="header-top-item">
-                        <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                            <circle cx="12" cy="10" r="3" />
-                        </svg>
-                        <span>123 Medical Center Drive</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+    <header class="header" style="background-color: #7a5025; color: white;">
+       
         <!-- Main navigation -->
         <div class="container header-main">
             <div class="header-content">
                 <div class="logo">
-                    <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    @* <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-                    </svg>
-                    <span class="logo-text">CareCenter</span>
+                    </svg> *@
+                    @* <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-book" viewBox="0 0 16 16">
+                        <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783"/>
+                    </svg> *@
+                    <img src="~/assets/LogoBgRemove.png" width="15%"/>
+                    <span style="color: White;">جايلك من هناك</span>
                 </div>
 
                 <nav class="nav" id="mainNav">
                      <a asp-action="Index" asp-controller="Home" class="nav-link">Home</a>
-                    @* <a href="#services" class="nav-link">Services</a>
-                    <a asp-action="Index" asp-controller="Doctor" class="nav-link">Doctors</a>
-                    <a asp-action="Index" asp-controller="Patient" class="nav-link">Patients</a>
-                    <a asp-action="Index" asp-controller="Appointment" class="nav-link">Appointments</a>  *@
-       
-                    <a asp-action="Index" asp-controller="Game" class="nav-link"> Game</a>
+                   
+                    @* <a asp-action="Index" asp-controller="Game" class="nav-link"> Game</a>
                     <a asp-action="Group1" asp-controller="Game" class="nav-link"> Group1</a>
                     <a asp-action="Start" asp-controller="GameGroup1" class="nav-link"> Start-Group1</a>
-                    <a asp-action="Start" asp-controller="Game" class="nav-link"> Start-Group2</a>
+                    <a asp-action="Start" asp-controller="Game" class="nav-link"> Start-Group2</a> *@
+                    <a asp-action="SelectTeam" asp-controller="Game" class="nav-link"> Start-Group3-teams</a>
                 </nav>
 
                 <div class="header-actions">
@@ -98,128 +72,21 @@
     </main>
 
     <!-- Footer -->
-    <footer class="footer" id="contact" style="position: absolute; width:100%">
+    <footer class="footer" id="contact" style="position: absolute; width:100%; background-color: #7a5025; color: white;">
         <div class="container footer-content">
-            <div class="footer-grid">
-                <div class="footer-column">
-                    <div class="footer-logo">
-                        <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-                        </svg>
-                        <span class="footer-logo-text">CareCenter</span>
-                    </div>
-                    <p class="footer-description">
-                        Providing exceptional healthcare services with compassion, expertise, and cutting-edge medical technology.
-                        Your health is our priority.
-                    </p>
-                    <div class="social-links">
-                        <button class="btn btn-icon btn-secondary">
-                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-                            </svg>
-                        </button>
-                        <button class="btn btn-icon btn-secondary">
-                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
-                            </svg>
-                        </button>
-                        <button class="btn btn-icon btn-secondary">
-                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                            </svg>
-                        </button>
-                        <button class="btn btn-icon btn-secondary">
-                            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                                <rect width="4" height="12" x="2" y="9" />
-                                <circle cx="4" cy="4" r="2" />
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="footer-column">
-                    <h3 class="footer-heading">Quick Links</h3>
-                    <ul class="footer-links">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#doctors">Our Doctors</a></li>
-                        <li><a href="#appointment">Book Appointment</a></li>
-                        <li><a href="#">Patient Portal</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-column">
-                    <h3 class="footer-heading">Services</h3>
-                    <ul class="footer-links">
-                        <li><a href="#">Cardiology</a></li>
-                        <li><a href="#">Neurology</a></li>
-                        <li><a href="#">Pediatrics</a></li>
-                        <li><a href="#">Orthopedics</a></li>
-                        <li><a href="#">Ophthalmology</a></li>
-                        <li><a href="#">Emergency Care</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-column">
-                    <h3 class="footer-heading">Contact Info</h3>
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                                <circle cx="12" cy="10" r="3" />
-                            </svg>
-                            <div>
-                                123 Medical Center Drive<br>
-                                Healthcare City, HC 12345
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                            </svg>
-                            <div>
-                                General: (555) 123-4567<br>
-                                Emergency: (555) 911-0000
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect width="20" height="16" x="2" y="4" rx="2" />
-                                <path d="m2 7 10 7 10-7" />
-                            </svg>
-                            <div>info@carecenter.com</div>
-                        </div>
-                        <div class="contact-item">
-                            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="12" cy="12" r="10" />
-                                <polyline points="12 6 12 12 16 14" />
-                            </svg>
-                            <div>
-                                Mon-Fri: 8:00 AM - 6:00 PM<br>
-                                Sat: 9:00 AM - 4:00 PM<br>
-                                Emergency: 24/7
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
+            
+            <!-- <div class="footer-bottom"> --> 
                 <div class="footer-bottom-content">
                     <div class="copyright">
-                        © 2024 CareCenter Hospital. All rights reserved.
+                        © 2025 جايلك من هناك
                     </div>
-                    <div class="footer-bottom-links">
+                   <!-- <div class="footer-bottom-links">
                         <a href="#">Privacy Policy</a>
                         <a href="#">Terms of Service</a>
                         <a href="#">Patient Rights</a>
-                    </div>
+                    </div> -->
                 </div>
-            </div>
+             <!-- </div> -->
         </div>
     </footer>
 

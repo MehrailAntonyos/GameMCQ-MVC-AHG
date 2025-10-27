@@ -1,4 +1,4 @@
-﻿@{
+﻿@* @{
     ViewData["Title"] = "Leaderboard";
 }
 
@@ -11,4 +11,65 @@
     }
 </ul>
 
-<a href="@Url.Action("ResetLeaderboard", "Game")">Reset Leaderboard</a>
+<a href="@Url.Action("ResetLeaderboard", "Game")">Reset Leaderboard</a> *@
+
+
+
+@model List<KeyValuePair<string, int>>
+@{
+    ViewData["Title"] = "ترتيب الفرق";
+}
+@* 
+<h1>🏆 لوحة ترتيب الفرق</h1>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>الفريق</th>
+            <th>النقاط</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var team in Model)
+        {
+            <tr>
+                <td>@team.Key</td>
+                <td>@team.Value</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a href="@Url.Action("SelectTeam", "Game")" class="btn btn-primary">ابدأ لعبة جديدة 🎮</a>
+<a href="@Url.Action("ResetLeaderboard", "Game")" class="btn btn-danger">إعادة تعيين الترتيب 🔁</a> *@
+
+
+<div class="card service-card text-center">
+    <h2 class="mt-2">🏆 لوحة ترتيب الفرق</h2>
+
+        <div class="card-content">
+            <ul class="feature-list">
+                      <table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>الفريق</th>
+            <th>النقاط</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var team in Model)
+        {
+            <tr>
+                <td>@team.Key</td>
+                <td>@team.Value</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a href="@Url.Action("SelectTeam", "Game")" class="btn btn-primary" style=" background-color: #7a5025; color: white;">
+ابدأ لعبة جديدة 🎮</a>
+<a href="@Url.Action("ResetLeaderboard", "Game")" class="btn btn-danger">إعادة تعيين الترتيب 🔁</a>  
+            </ul>
+        </div>
+</div>

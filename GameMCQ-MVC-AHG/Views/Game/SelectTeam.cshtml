@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "اختيار الفريق";
+}
+@* 
+<h2>🏆 اختر فريقك</h2>
+
+<form method="post" action="@Url.Action("SelectTeam", "Game")">
+    <div style="display:flex; gap:20px; flex-wrap:wrap;">
+        <button type="submit" name="teamName" value="Team 1" class="btn btn-primary">الفريق 1 🔵</button>
+        <button type="submit" name="teamName" value="Team 2" class="btn btn-success">الفريق 2 🟢</button>
+        <button type="submit" name="teamName" value="Team 3" class="btn btn-warning">الفريق 3 🟡</button>
+        <button type="submit" name="teamName" value="Team 4" class="btn btn-danger">الفريق 4 🔴</button>
+    </div>
+</form> *@
+
+
+<div class="card service-card text-center">
+               <h2 class="mt-2">🏆 اختر فريقك</h2>
+
+                <div class="card-content">
+                    <ul class="feature-list">
+                          <form method="post" action="@Url.Action("SelectTeam", "Game")">
+    <div style="display:flex; flex-direction: column; gap: 0.5rem">
+        <button type="submit" name="teamName" value="Team 1" class="btn btn-primary">الفريق 1 🔵</button>
+        <button type="submit" name="teamName" value="Team 2" class="btn btn-success">الفريق 2 🟢</button>
+        <button type="submit" name="teamName" value="Team 3" class="btn btn-warning">الفريق 3 🟡</button>
+        <button type="submit" name="teamName" value="Team 4" class="btn btn-danger">الفريق 4 🔴</button>
+    </div>
+</form>
+                    </ul>
+                </div>
+            </div>

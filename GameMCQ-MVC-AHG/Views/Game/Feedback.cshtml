@@ -7,11 +7,9 @@
     int CurrentIndex = ViewBag.CurrentIndex;
 }
 
-<div style="text-align:center; margin-top:50px;">
+@* <div style="text-align:center; margin-top:50px;">
     @if (isCorrect)
     {
-        @* <img src="~/images/correct.png" alt="Correct" style="width:150px;" /> *@
-
         if (CurrentIndex == 1)
         {
             <img width="50%" src="~/assets/8.jpeg" />
@@ -43,4 +41,100 @@
     {
         <a href="@Url.Action("Result", "Game")" class="btn btn-success">عرض النتيجة النهائية 🏁</a>
     }
+</div> *@
+
+@* <div class="card-content">
+    <ul class="feature-list">
+           @if (isCorrect)
+    {
+        if (CurrentIndex == 1)
+        {
+            <img width="50%" src="~/assets/8.jpeg" />
+        }
+        else if (CurrentIndex == 2)
+        {
+            <img width="50%" src="~/assets/9.jpeg" />
+        }
+        <h2 style="color:green;">إجابة صحيحة! 🎉</h2>
+        <p>+@points نقطة</p>
+
+    }
+    else
+    {
+        <img src="~/images/wrong.png" alt="Wrong" style="width:150px;" />
+        <h2 style="color:red;">إجابة خاطئة ❌</h2>
+        <p>+0 نقطة</p>
+    }
+
+    <p>مجموع نقاطك الآن: <strong>@score</strong></p>
+
+    @if (hasNext)
+    {
+        <form method="post" action="@Url.Action("NextQuestion", "Game")">
+            <button type="submit" class="btn btn-primary">التالي ⏭️</button>
+        </form>
+    }
+    else
+    {
+        <a href="@Url.Action("Result", "Game")" class="btn btn-success">عرض النتيجة النهائية 🏁</a>
+    }  
+    </ul>
+</div> *@
+
+
+<div class="card service-card text-center">
+    <div class="card-content">
+        <ul class="feature-list">
+            @if (isCorrect)
+            {
+                <h2 class="text-success">إجابة صحيحة 🎉</h2>
+                <p>+@points نقطة</p>
+
+            }
+            else
+            {
+                <h2 class="text-danger">إجابة خاطئة ❌</h2>
+                <p>+0 نقطة</p>
+            }
+
+            <p>مجموع نقاطك الآن: <strong>@score</strong></p>
+
+            @if (score < 10)
+            {
+                <img src="~/assets/10.jpeg" alt="10.jpeg" />
+            }
+            else if (score >= 10 && score < 20)
+            {
+                <img src="~/assets/5.jpeg" alt="5.jpeg" />
+            }
+            else if (score >= 20 && score < 30)
+            {
+                <img src="~/assets/6.jpeg" alt="6.jpeg" />
+            }
+            else if (score >= 30 && score < 40)
+            {
+                <img src="~/assets/7.jpeg" alt="7.jpeg" />
+            }
+            else if (score >= 40 && score < 50)
+            {
+                <img style="border-radius:0.5rem;" src="~/assets/9.jpeg" alt="9.jpeg" />
+            }
+            else
+            {
+                <img src="~/assets/8.jpeg" alt="8.jpeg" />
+            }
+
+            @if (hasNext)
+            {
+                <form method="post" action="@Url.Action("NextQuestion", "Game")">
+                    <button type="submit" class="btn" style=" background-color: #7a5025; color: white;">
+                    التالي ></button>
+                </form>
+            }
+            else
+            {
+                <a href="@Url.Action("Result", "Game")" class="btn btn-success">عرض النتيجة النهائية 🏁</a>
+            }
+        </ul>
+    </div>
 </div>

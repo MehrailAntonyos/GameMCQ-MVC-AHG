@@ -1,4 +1,4 @@
-﻿@* @{
+@* @{
     ViewData["Title"] = "Bible Game";
     var answers = ViewBag.Answers as List<string>;
 }
@@ -17,7 +17,7 @@
     var answers = ViewBag.Answers as List<string>;
 }
 
-<h2>@ViewBag.Question</h2>
+@* <h2>@ViewBag.Question</h2>
 <p>السؤال رقم @ViewBag.Index من @ViewBag.Total</p>
 
 <form method="post" action="@Url.Action("SubmitAnswer", "Game")">
@@ -27,4 +27,24 @@
     
         <br />
     }
-</form>
+</form> *@
+
+<div class="card service-card text-center">
+    <p class="mt-2">السؤال رقم @ViewBag.Index من @ViewBag.Total </p>
+    <h2 class="mt-2">@ViewBag.Question</h2>
+
+        <div class="card-content">
+            <ul class="feature-list">
+                    <form method="post" action="@Url.Action("SubmitAnswer", "Game")">
+                        @for (int i = 0; i < answers.Count; i++)
+                        {
+                            <button type="submit" name="answerIndex" value="@i" 
+                            style="margin:5px; padding:10px; background-color: #7a5025; color: white;
+                            border-radius: 0.5rem">@answers[i]</button>
+                        
+                            <br />
+                        }
+                    </form>       
+            </ul>
+        </div>
+</div>

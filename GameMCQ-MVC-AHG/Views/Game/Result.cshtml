@@ -47,7 +47,7 @@ else
 
 
 
-
+@* 
 @{
     ViewData["Title"] = "نتيجتك";
 }
@@ -67,5 +67,58 @@ else
     <h2 style="color:red;">❌ لم تجب أي إجابة صحيحة. حاول مرة أخرى!</h2>
 }
 
-<a href="@Url.Action("Start", "Game")" class="btn btn-primary">إعادة اللعب 🔁</a>
+<a href="@Url.Action("Start", "Game")" class="btn btn-primary">إعادة اللعب 🔁</a> *@
 
+
+
+
+@{
+    ViewData["Title"] = "نتيجتك";
+}
+
+@* <h1>🎯 النتيجة النهائية</h1>
+
+<h3>الفريق: <span style="color:blue;">@ViewBag.Team</span></h3>
+
+@if (ViewBag.Score == ViewBag.Total)
+{
+    <h2 style="color:green;">🎉 ممتاز! أجبت جميع الأسئلة بشكل صحيح!</h2>
+}
+else if (ViewBag.Score > 0)
+{
+    <h2 style="color:orange;">👏 أحسنت! حصلت على @ViewBag.Score من @ViewBag.Total نقطة.</h2>
+}
+else
+{
+    <h2 style="color:red;">❌ لم تجب أي إجابة صحيحة. حاول مرة أخرى!</h2>
+}
+
+<a href="@Url.Action("Start", "Game")" class="btn btn-primary">إعادة اللعب 🔁</a>
+<a href="@Url.Action("Leaderboard", "Game")" class="btn btn-success">عرض ترتيب الفرق 🏆</a> *@
+
+
+<div class="card service-card text-center">
+    <p class="mt-2">الفريق: <span class="text-success" style="font-weight:800;">@ViewBag.Team</span></p>
+    <h2 class="mt-2">🎯 النتيجة النهائية</h2>
+
+        <div class="card-content">
+            <ul class="feature-list">
+                    @if (ViewBag.Score == ViewBag.Total)
+{
+    <h2 style="color:green;">🎉 ممتاز! أجبت جميع الأسئلة بشكل صحيح!</h2>
+}
+else if (ViewBag.Score > 0)
+{
+    <h2 style="color:orange;">👏 حصلت على @ViewBag.Score من @ViewBag.Total نقطة</h2>
+}
+else
+{
+    <h2 style="color:red;">❌ لم تجب أي إجابة صحيحة. حاول مرة أخرى!</h2>
+}
+
+@* <a href="@Url.Action("Start", "Game")" class="btn btn-primary" style=" background-color: #7a5025; color: white;">
+إعادة اللعب 🔁</a> *@
+<a href="@Url.Action("Leaderboard", "Game")" class="btn btn-success">عرض ترتيب الفرق 🏆</a>     
+            </ul>
+        </div>
+</div>
