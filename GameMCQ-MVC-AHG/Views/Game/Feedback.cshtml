@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Feedback";
+    bool isCorrect = ViewBag.IsCorrect;
+    int points = ViewBag.Points;
+    int score = ViewBag.Score;
+    bool hasNext = ViewBag.HasNext;
+    int CurrentIndex = ViewBag.CurrentIndex;
+}
+
+<div style="text-align:center; margin-top:50px;">
+    @if (isCorrect)
+    {
+        @* <img src="~/images/correct.png" alt="Correct" style="width:150px;" /> *@
+
+        if (CurrentIndex == 1)
+        {
+            <img width="50%" src="~/assets/8.jpeg" />
+        }
+        else if (CurrentIndex == 2)
+        {
+            <img width="50%" src="~/assets/9.jpeg" />
+        }
+        <h2 style="color:green;">إجابة صحيحة! 🎉</h2>
+        <p>+@points نقطة</p>
+
+    }
+    else
+    {
+        <img src="~/images/wrong.png" alt="Wrong" style="width:150px;" />
+        <h2 style="color:red;">إجابة خاطئة ❌</h2>
+        <p>+0 نقطة</p>
+    }
+
+    <p>مجموع نقاطك الآن: <strong>@score</strong></p>
+
+    @if (hasNext)
+    {
+        <form method="post" action="@Url.Action("NextQuestion", "Game")">
+            <button type="submit" class="btn btn-primary">التالي ⏭️</button>
+        </form>
+    }
+    else
+    {
+        <a href="@Url.Action("Result", "Game")" class="btn btn-success">عرض النتيجة النهائية 🏁</a>
+    }
+</div>

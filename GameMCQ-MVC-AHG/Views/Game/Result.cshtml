@@ -1,0 +1,71 @@
+﻿@* @{
+    ViewData["Title"] = "Result";
+    int points = ViewBag.Points ?? 0;
+}
+
+<h1>Result</h1>
+
+@if (points > 0)
+{
+    <div style="color: green;">
+        <h2>🎉 Correct Answer!</h2>
+        <p>You scored @points points.</p>
+    </div>
+}
+else
+{
+    <div style="color: red;">
+        <h2>❌ Wrong Answer!</h2>
+        <p>You scored 0 points. Try again!</p>
+    </div>
+}
+
+<a href="@Url.Action("Group1", "Game")" class="btn btn-primary">Play Again</a> *@
+
+
+@* @{
+    ViewData["Title"] = "نتيجتك";
+}
+
+<h1>🎯 النتيجة</h1>
+
+@if (ViewBag.Score == ViewBag.Total)
+{
+    <h2 style="color:green;">🎉 ممتاز! أجبت جميع الأسئلة بشكل صحيح!</h2>
+}
+else if (ViewBag.Score > 0)
+{
+    <h2 style="color:orange;">👏 أحسنت! حصلت على @ViewBag.Score من @ViewBag.Total نقطة.</h2>
+}
+else
+{
+    <h2 style="color:red;">❌ لم تجب أي إجابة صحيحة. حاول مرة أخرى!</h2>
+}
+
+<a href="@Url.Action("Start", "Game")" class="btn btn-primary">إعادة اللعب</a> *@
+
+
+
+
+
+@{
+    ViewData["Title"] = "نتيجتك";
+}
+
+<h1>🎯 النتيجة النهائية</h1>
+
+@if (ViewBag.Score == ViewBag.Total)
+{
+    <h2 style="color:green;">🎉 ممتاز! أجبت جميع الأسئلة بشكل صحيح!</h2>
+}
+else if (ViewBag.Score > 0)
+{
+    <h2 style="color:orange;">👏 أحسنت! حصلت على @ViewBag.Score من @ViewBag.Total نقطة.</h2>
+}
+else
+{
+    <h2 style="color:red;">❌ لم تجب أي إجابة صحيحة. حاول مرة أخرى!</h2>
+}
+
+<a href="@Url.Action("Start", "Game")" class="btn btn-primary">إعادة اللعب 🔁</a>
+

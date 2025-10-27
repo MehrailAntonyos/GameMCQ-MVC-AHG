@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Result";
+    int score = ViewBag.Score;
+    int total = ViewBag.Total;
+}
+
+<h1>نتيجتك</h1>
+
+@if (score == total)
+{
+    <h2 style="color:green;">🎉 ممتاز! أجبت كل الأسئلة بشكل صحيح!</h2>
+}
+else if (score > 0)
+{
+    <h2 style="color:orange;">👏 أحسنت! حصلت على @score من @total نقطة.</h2>
+}
+else
+{
+    <h2 style="color:red;">❌ لم تجب بشكل صحيح، حاول مرة أخرى!</h2>
+}
+
+<a href="@Url.Action("Start", "Game")" class="btn btn-primary">ابدأ من جديد</a>
