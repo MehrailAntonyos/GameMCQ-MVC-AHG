@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Leaderboard";
+}
+
+<h1>Leaderboard</h1>
+
+<ul>
+    @foreach (var score in Model)
+    {
+        <li>@score points</li>
+    }
+</ul>
+
+<a href="@Url.Action("ResetLeaderboard", "Game")">Reset Leaderboard</a>

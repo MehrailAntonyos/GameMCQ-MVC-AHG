@@ -9,7 +9,11 @@ namespace GameMCQ_MVC_AHG
             // Add services to the container.
             builder.Services.AddControllersWithViews();
 
+            //var app = builder.Build();
+
+            builder.Services.AddSession();
             var app = builder.Build();
+
 
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
@@ -19,6 +23,7 @@ namespace GameMCQ_MVC_AHG
             app.UseStaticFiles();
 
             app.UseRouting();
+            app.UseSession();
 
             app.UseAuthorization();
 

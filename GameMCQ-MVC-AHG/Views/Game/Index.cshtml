@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Trivia Game";
+}
+
+<h1>Trivia Game</h1>
+
+<div>
+    <p>What is the capital of France?</p>
+    <form method="post" action="@Url.Action("SubmitAnswer", "Game")">
+        <button type="submit" name="points" value="10">Paris</button>
+        <button type="submit" name="points" value="0">London</button>
+        <button type="submit" name="points" value="0">Berlin</button>
+    </form>
+</div>
